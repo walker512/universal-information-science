@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="320" viewBox="0 0 1100 320" role="img" aria-labelledby="t d">
+<title id="t">UIS Labs, reproducible experiments for evidence and uncertainty</title>
+<desc id="d">Three linked steps, observe, infer, and verify, on a navy background.</desc>
+<defs><linearGradient id="g" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#0a182b"/><stop offset="1" stop-color="#163b50"/></linearGradient><pattern id="p" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#7ab4bb" opacity=".24"/></pattern></defs>
+<rect width="1100" height="320" rx="25" fill="url(#g)"/><rect width="1100" height="320" rx="25" fill="url(#p)"/>
+<g font-family="system-ui,sans-serif"><text x="61" y="73" fill="#a1e0d1" font-size="17" letter-spacing="4">UNIVERSAL INFORMATION SCIENCE</text>
+<text x="58" y="160" fill="#fff8e8" font-size="82" font-weight="750">UIS Labs</text>
+<text x="63" y="205" fill="#e1edf2" font-size="26">How much evidence is enough?</text>
+<text x="64" y="265" fill="#a1e0d1" font-size="16" letter-spacing="2">6 EXPERIMENTS  /  OFFLINE  /  WALKER512</text>
+<path d="M695 166H1000" stroke="#82cbcb" stroke-width="3" fill="none" opacity=".65"/>
+<path d="M746 160l9 6-9 6m113-12 9 6-9 6" stroke="#b9dfd9" stroke-width="2" fill="none"/>
+<g fill="#123448" stroke-width="3"><circle cx="696" cy="166" r="35" stroke="#a2e1d0"/><circle cx="820" cy="166" r="35" stroke="#e9bd72"/><circle cx="944" cy="166" r="35" stroke="#a2e1d0"/></g>
+<g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path stroke="#a2e1d0" d="M678 170l18-13 18 13m-29 3h22"/><path stroke="#e9bd72" d="M805 174l10-10 8 5 10-16"/><path stroke="#a2e1d0" d="M930 165l9 9 18-19"/></g>
+<g font-size="14" letter-spacing="1" fill="#e1edf2" text-anchor="middle"><text x="696" y="226">OBSERVE</text><text x="820" y="226">INFER</text><text x="944" y="226">VERIFY</text></g></g></svg>
